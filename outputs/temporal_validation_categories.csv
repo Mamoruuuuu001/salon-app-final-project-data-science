@@ -1,0 +1,23 @@
+Treatment category,Product line,train_count,train_lift,test_count,test_lift,validated
+TCM & Holistic,Swiss Calm,4,3.1634146341463416,3,3.655555555555556,True
+Classic Facials,Swiss Moisture Balance,8,2.4725366376742524,0,0.0,False
+Machine & Luxe Therapies,AMPOULES,10,2.389682174113312,3,1.2276119402985075,True
+Classic Facials,Eye Elixirs,13,2.3261364420224875,4,1.0502793296089385,False
+Classic Facials,Swiss Purity,4,2.2664919178680645,1,1.8379888268156426,False
+Classic Facials,Other Skin Care,16,2.2664919178680645,3,1.3784916201117319,True
+Machine & Luxe Therapies,Sun Protection Care,10,2.071057884231537,8,2.455223880597015,True
+Classic Facials,Swiss Calm,9,1.9123525557011796,3,0.9189944134078213,False
+Classic Facials,Cleansers,11,1.8698558322411534,7,1.1696292534281363,False
+Classic Facials,Toners,20,1.837696149622755,4,0.735195530726257,False
+Machine & Luxe Therapies,Swissceuticals,19,1.7360338147234944,9,1.6997703788748566,True
+Machine & Luxe Therapies,Exfoliator,6,1.6945019052803483,0,0.0,False
+Machine & Luxe Therapies,Beaubelle Iconnovations,33,1.627259766181922,11,1.5004145936981759,True
+Classic Facials,AMPOULES,6,1.5691097892932755,2,0.6126629422718809,False
+Classic Facials,Beaubelle Iconnovations,29,1.564958705194616,7,0.7147734326505276,False
+Machine & Luxe Therapies,Cleansers,10,1.5532934131736527,5,1.116010854816825,False
+Classic Facials,Exfoliator,5,1.5453353985464076,2,1.8379888268156426,True
+Machine & Luxe Therapies,Toners,17,1.4273507039974107,7,1.7186567164179103,True
+Classic Facials,Swissceuticals,14,1.3998920669185106,6,0.8483025354533734,False
+Classic Facials,Sun Protection Care,6,1.3598951507208388,2,0.45949720670391064,False
+Machine & Luxe Therapies,Other Skin Care,10,1.2944111776447107,1,0.6138059701492538,False
+Machine & Luxe Therapies,Specialty Mask,4,1.242634730538922,0,,False

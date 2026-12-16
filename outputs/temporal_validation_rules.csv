@@ -1,0 +1,54 @@
+kind,If client had,Recommend,train_count,train_conf,train_lift,test_antecedent_visits,test_count,test_conf,test_lift,status
+Service -> Retail,Fair Skin Facial,Glow & Fair Limited Edition Set,4,0.0975609756097561,63.268292682926834,1,0,0.0,,Not repeated in test
+Service -> Retail,Anti-Blue Light Pico Therapy,Alpine Refreshing Toner (200ml),4,0.06557377049180327,18.899817850637522,0,0,,,Treatment not offered in test window
+Service -> Retail,Anti-Blue Light Pico Therapy,Doctor Oxygen - Extraordinary Skin Repair Concentrate (30ml),5,0.08196721311475409,8.859289617486338,0,0,,,Treatment not offered in test window
+Service -> Retail,Eye Treatment,Anti-Fatigue Eye Contour Gel (15g),4,0.03508771929824561,5.68859649122807,11,1,0.09090909090909091,5.9818181818181815,"Directional (n=1, lift>1.2)"
+Service -> Retail,Oxy-Pico Laser,Smart Tone - Color Control Correction Cream SPF30 (50ml),6,0.02255639097744361,4.500867553499133,32,0,0.0,0.0,Not repeated in test
+Service -> Retail,Oxygen Skin Fitness Facial,Doctor Oxygen - Extraordinary Skin Repair Concentrate (30ml),4,0.0404040404040404,4.367003367003367,11,0,0.0,0.0,Not repeated in test
+Service -> Retail,Vitamin Hydration Facial,Super Oxygen - Skin Fitness Mask (50g),5,0.04201680672268907,2.724789915966386,0,0,,,Treatment not offered in test window
+Service -> Retail,Picojoie Laser,Smooth Balancing Tonic (200ml),6,0.01657458563535912,2.6871546961325974,22,1,0.045454545454545456,2.9909090909090907,"Directional (n=1, lift>1.2)"
+Service -> Retail,Picojoie Laser,Super Oxygen - Skin Fitness Mask (50g),15,0.041436464088397795,2.687154696132597,22,0,0.0,0.0,Not repeated in test
+Service -> Retail,Picojoie Laser,Doctor Oxygen - Extraordinary Skin Repair Concentrate (30ml),7,0.019337016574585638,2.090009208103131,22,3,0.13636363636363635,4.984848484848484,"Confirmed (n>=2, lift>1.2)"
+Service -> Service,Classic Wellness Facial + Picojoie Laser,HIFU Lifting,18,1.0,17.40939597315436,6,0,0.0,0.0,Not repeated in test
+Service -> Service,Classic Wellness Facial + ExpreSculpt / EMS Muscle Toning + Picojoie Laser,HIFU Lifting,17,1.0,17.40939597315436,0,0,,,Treatment not offered in test window
+Service -> Service,Classic Wellness Facial + ExpreSculpt / EMS Muscle Toning,HIFU Lifting,18,1.0,17.40939597315436,0,0,,,Treatment not offered in test window
+Service -> Service,Eye Treatment + TCM Wellness Therapy,Acupuncture (TCM),5,0.7142857142857143,15.18735362997658,0,0,,,Treatment not offered in test window
+Service -> Service,Acupuncture (TCM) + Eye Treatment,TCM Wellness Therapy,5,0.45454545454545453,15.116550116550115,0,0,,,Treatment not offered in test window
+Service -> Service,HIFU Lifting + Picojoie Laser,Classic Wellness Facial,18,1.0,13.371134020618555,2,0,0.0,0.0,Not repeated in test
+Service -> Service,ExpreSculpt / EMS Muscle Toning + HIFU Lifting + Picojoie Laser,Classic Wellness Facial,17,1.0,13.371134020618555,0,0,,,Treatment not offered in test window
+Service -> Service,ExpreSculpt / EMS Muscle Toning + HIFU Lifting,Classic Wellness Facial,18,0.8999999999999999,12.0340206185567,0,0,,,Treatment not offered in test window
+Service -> Service,ExpreSculpt / EMS Muscle Toning + Picojoie Laser,HIFU Lifting,17,0.6538461538461539,11.383066597831698,0,0,,,Treatment not offered in test window
+Service -> Service,Classic Wellness Facial + Picojoie Laser,ExpreSculpt / EMS Muscle Toning,17,0.9444444444444444,9.569878472222223,6,0,0.0,,Not repeated in test
+Service -> Service,HIFU Lifting + Picojoie Laser,ExpreSculpt / EMS Muscle Toning,17,0.9444444444444444,9.569878472222223,2,0,0.0,,Not repeated in test
+Service -> Service,Classic Wellness Facial + HIFU Lifting + Picojoie Laser,ExpreSculpt / EMS Muscle Toning,17,0.9444444444444444,9.569878472222223,0,0,,,Treatment not offered in test window
+Service -> Service,ExpreSculpt / EMS Muscle Toning + Picojoie Laser,Classic Wellness Facial,17,0.6538461538461539,8.742664551942902,0,0,,,Treatment not offered in test window
+Service -> Service,Essential Post-Care Treatment,Oxy-Pico Laser,24,0.8571428571428572,8.358754027926961,2,2,1.0,10.28125,"Confirmed (n>=2, lift>1.2)"
+Service -> Service,Oxy-Pico Laser,Essential Post-Care Treatment,24,0.09022556390977444,8.358754027926961,32,2,0.0625,10.28125,"Confirmed (n>=2, lift>1.2)"
+Service -> Service,Acupuncture (TCM) + TCM Wellness Therapy,Eye Treatment,5,0.35714285714285715,8.1265664160401,0,0,,,Treatment not offered in test window
+Service -> Service,HIFU Lifting,Laser & Light Therapy,7,0.046979865771812075,7.168574812475326,28,6,0.21428571428571427,1.7625,"Confirmed (n>=2, lift>1.2)"
+Service -> Service,Laser & Light Therapy,HIFU Lifting,7,0.411764705882353,7.168574812475326,40,6,0.15,1.7625,"Confirmed (n>=2, lift>1.2)"
+Service -> Service,Classic Wellness Facial + ExpreSculpt / EMS Muscle Toning,Picojoie Laser,17,0.9444444444444444,6.767648864333948,0,0,,,Treatment not offered in test window
+Service -> Service,Classic Wellness Facial + ExpreSculpt / EMS Muscle Toning + HIFU Lifting,Picojoie Laser,17,0.9444444444444444,6.767648864333948,0,0,,,Treatment not offered in test window
+Service -> Service,ExpreSculpt / EMS Muscle Toning + HIFU Lifting,Picojoie Laser,17,0.8499999999999999,6.090883977900552,0,0,,,Treatment not offered in test window
+Service -> Service,Eye Treatment,Other Signature Facial,4,0.03508771929824561,5.3539731682146545,11,0,0.0,0.0,Not repeated in test
+Service -> Service,Other Signature Facial,Eye Treatment,4,0.23529411764705882,5.3539731682146545,3,0,0.0,0.0,Not repeated in test
+Service -> Service,Classic Wellness Facial + HIFU Lifting,ExpreSculpt / EMS Muscle Toning,18,0.47368421052631576,4.799753289473684,7,0,0.0,,Not repeated in test
+Service -> Service,Classic Wellness Facial,Laser & Light Therapy,5,0.02577319587628866,3.9326864766525165,87,4,0.04597701149425287,0.37816091954022985,Weakened (lift <= 1.2)
+Service -> Service,Laser & Light Therapy,Classic Wellness Facial,5,0.29411764705882354,3.9326864766525165,40,4,0.1,0.3781609195402299,Weakened (lift <= 1.2)
+Service -> Service,Body Contouring Tech,ExpreSculpt / EMS Muscle Toning,13,0.3823529411764706,3.8743106617647065,0,0,,,Treatment not offered in test window
+Service -> Service,ExpreSculpt / EMS Muscle Toning,Body Contouring Tech,13,0.05078125,3.874310661764706,0,0,,,Treatment not offered in test window
+Service -> Service,Acupuncture (TCM),TCM Wellness Therapy,14,0.11475409836065573,3.8163093736864226,9,0,0.0,0.0,Not repeated in test
+Service -> Service,TCM Wellness Therapy,Acupuncture (TCM),14,0.1794871794871795,3.8163093736864226,2,0,0.0,0.0,Not repeated in test
+Service -> Service,Therapeutic Wellness Facial,Fair Skin Facial,4,0.0547945205479452,3.4667557634480453,16,1,0.0625,20.5625,"Directional (n=1, lift>1.2)"
+Service -> Service,Fair Skin Facial,Therapeutic Wellness Facial,4,0.0975609756097561,3.4667557634480453,1,1,1.0,20.5625,"Directional (n=1, lift>1.2)"
+Service -> Service,Classic Wellness Facial,HIFU Lifting,38,0.1958762886597938,3.410087871030236,87,7,0.08045977011494253,0.9454022988505747,Weakened (lift <= 1.2)
+Service -> Service,HIFU Lifting,Classic Wellness Facial,38,0.2550335570469799,3.410087871030236,28,7,0.25,0.9454022988505747,Weakened (lift <= 1.2)
+Service -> Service,Classic Wellness Facial + HIFU Lifting,Picojoie Laser,18,0.47368421052631576,3.3943006687990698,7,0,0.0,0.0,Not repeated in test
+Service -> Service,Oxy-Pico Laser,Laser & Light Therapy,5,0.01879699248120301,2.8681999115435652,32,2,0.0625,0.5140625,Weakened (lift <= 1.2)
+Service -> Service,Laser & Light Therapy,Oxy-Pico Laser,5,0.29411764705882354,2.8681999115435652,40,2,0.05,0.5140625,Weakened (lift <= 1.2)
+Service -> Service,TCM Wellness Therapy,Anti-Blue Light Pico Therapy,5,0.06410256410256411,2.7259352669188734,2,0,0.0,,Not repeated in test
+Service -> Service,Anti-Blue Light Pico Therapy,TCM Wellness Therapy,5,0.08196721311475409,2.7259352669188734,0,0,,,Treatment not offered in test window
+Service -> Service,Eye Treatment,Absolute Firming Facial,6,0.052631578947368425,2.5759682224429,11,0,0.0,,Not repeated in test
+Service -> Service,Absolute Firming Facial,Eye Treatment,6,0.11320754716981132,2.5759682224429,0,0,,,Treatment not offered in test window
+Service -> Service,Eye Treatment,Acupuncture (TCM),11,0.09649122807017545,2.051624964049468,11,0,0.0,0.0,Not repeated in test
+Service -> Service,Acupuncture (TCM),Eye Treatment,11,0.0901639344262295,2.0516249640494677,9,0,0.0,0.0,Not repeated in test

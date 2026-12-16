@@ -1,0 +1,23 @@
+{
+  "min_support": 0.001,
+  "min_count": 4,
+  "min_clients": 3,
+  "n_s2r": 17,
+  "n_s2r_active": 16,
+  "n_s2s": 46,
+  "k": 6,
+  "silhouette": 0.4084025907151668,
+  "ari_seeds": 0.997,
+  "ari_bootstrap": 0.887,
+  "active_recency_days": 180,
+  "personas": {
+    "3": "Retail-Only Product Shoppers",
+    "1": "Body Slimming Package Regulars",
+    "4": "TCM Wellness Seekers",
+    "5": "Promo-Driven Bargain Seekers",
+    "0": "Classic Facial Loyalists",
+    "2": "Machine & Laser Devotees"
+  },
+  "spearman_FM": 0.7462619515621595,
+  "log_pearson_FM": 0.6405575351138273
+}

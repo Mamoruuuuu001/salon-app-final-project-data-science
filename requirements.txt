@@ -1,0 +1,10 @@
+# Python 3.10+
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+mlxtend>=0.23
+scikit-learn>=1.4
+joblib>=1.3
+streamlit>=1.68
+jupyter>=1.0
+nbformat>=5.9

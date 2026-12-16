@@ -1,0 +1,10 @@
+# Proprietary POS data - NEVER commit or upload (data privacy policy)
+data/
+outputs/*.pkl
+outputs/client_segments.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+node_modules/
+# Design mockups (contain client codes)
+.superpowers/

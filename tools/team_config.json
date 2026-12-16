@@ -1,0 +1,21 @@
+{
+  "group_label": "[Team Member Names]",
+  "members": [
+    { "name": "", "student_id": "", "contribution": "" },
+    { "name": "", "student_id": "", "contribution": "" },
+    { "name": "", "student_id": "", "contribution": "" },
+    { "name": "", "student_id": "", "contribution": "" }
+  ],
+  "task_assignments": [
+    { "members": "", "share": "" },
+    { "members": "", "share": "" },
+    { "members": "", "share": "" },
+    { "members": "", "share": "" },
+    { "members": "", "share": "" },
+    { "members": "", "share": "" },
+    { "members": "", "share": "" },
+    { "members": "", "share": "" },
+    { "members": "", "share": "" },
+    { "members": "", "share": "" }
+  ]
+}

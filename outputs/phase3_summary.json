@@ -1,0 +1,131 @@
+{
+  "cutoff": "2024-10-10",
+  "train_visits": 2594,
+  "test_visits": 329,
+  "min_test_confirm": 2,
+  "retention": [
+    {
+      "kind": "Service -> Retail",
+      "train rules": 10.0,
+      "testable rules": 7.0,
+      "confirmed (n>=2)": 1.0,
+      "directional (n=1)": 2.0,
+      "confirmed rate": 0.14285714285714285,
+      "positive direction rate (n>=1)": 0.42857142857142855
+    },
+    {
+      "kind": "Service -> Service",
+      "train rules": 43.0,
+      "testable rules": 26.0,
+      "confirmed (n>=2)": 4.0,
+      "directional (n=1)": 2.0,
+      "confirmed rate": 0.15384615384615385,
+      "positive direction rate (n>=1)": 0.23076923076923078
+    }
+  ],
+  "category_validated": 8,
+  "category_total": 22,
+  "roi_recent_5": 345.7510225129408,
+  "roi_recent_10": 691.5020450258816,
+  "roi_recent_15": 1037.2530675388223,
+  "roi_hist_5": 671.8444444444445,
+  "roi_hist_10": 1343.688888888889,
+  "roi_hist_15": 2015.5333333333333,
+  "focus_ci": {
+    "recent_5": [
+      208.0,
+      472.9
+    ],
+    "recent_10": [
+      425.3,
+      958.2
+    ],
+    "recent_15": [
+      628.9,
+      1414.8
+    ],
+    "hist_5": [
+      419.0,
+      960.2
+    ],
+    "hist_10": [
+      806.3,
+      1943.6
+    ],
+    "hist_15": [
+      1192.9,
+      2829.8
+    ]
+  },
+  "retail_run_rate_q": 24877.975,
+  "retail_hist_q": 21544.09,
+  "broad": [
+    {
+      "scenario": "recent volume, +5pp (conservative)",
+      "eligible facial + machine visits / qtr": 66.5,
+      "current attachment": 0.15037593984962405,
+      "extra retail baskets / qtr": 2.825,
+      "median retail basket (MYR)": 330.0,
+      "gain MYR / qtr": 932.2500000000001,
+      "ci95_low": 727.3,
+      "ci95_high": 1138.1
+    },
+    {
+      "scenario": "recent volume, +10pp (moderate)",
+      "eligible facial + machine visits / qtr": 66.5,
+      "current attachment": 0.15037593984962405,
+      "extra retail baskets / qtr": 5.65,
+      "median retail basket (MYR)": 330.0,
+      "gain MYR / qtr": 1864.5000000000002,
+      "ci95_low": 1437.1,
+      "ci95_high": 2260.9
+    },
+    {
+      "scenario": "recent volume, +15pp (target)",
+      "eligible facial + machine visits / qtr": 66.5,
+      "current attachment": 0.15037593984962405,
+      "extra retail baskets / qtr": 8.475,
+      "median retail basket (MYR)": 330.0,
+      "gain MYR / qtr": 2796.75,
+      "ci95_low": 2089.9,
+      "ci95_high": 3402.9
+    },
+    {
+      "scenario": "typical volume, +5pp (conservative)",
+      "eligible facial + machine visits / qtr": 95.83333333333333,
+      "current attachment": 0.15037593984962405,
+      "extra retail baskets / qtr": 4.071115288220551,
+      "median retail basket (MYR)": 330.0,
+      "gain MYR / qtr": 1343.468045112782,
+      "ci95_low": 1033.9,
+      "ci95_high": 1640.3
+    },
+    {
+      "scenario": "typical volume, +10pp (moderate)",
+      "eligible facial + machine visits / qtr": 95.83333333333333,
+      "current attachment": 0.15037593984962405,
+      "extra retail baskets / qtr": 8.142230576441102,
+      "median retail basket (MYR)": 330.0,
+      "gain MYR / qtr": 2686.936090225564,
+      "ci95_low": 2058.6,
+      "ci95_high": 3304.9
+    },
+    {
+      "scenario": "typical volume, +15pp (target)",
+      "eligible facial + machine visits / qtr": 95.83333333333333,
+      "current attachment": 0.15037593984962405,
+      "extra retail baskets / qtr": 12.213345864661653,
+      "median retail basket (MYR)": 330.0,
+      "gain MYR / qtr": 4030.4041353383454,
+      "ci95_low": 3107.5,
+      "ci95_high": 4911.2
+    }
+  ],
+  "n_quarters": 18,
+  "last4_quarters": [
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3"
+  ]
+}

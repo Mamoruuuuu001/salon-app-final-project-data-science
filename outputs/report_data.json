@@ -1,0 +1,276 @@
+{
+  "table1": [
+    [
+      "Eye Treatment",
+      "Anti-Fatigue Eye Contour Gel",
+      5,
+      "0.17%",
+      "4.0% (\u22651.7%)",
+      "5.6x",
+      "0.86",
+      "Directional (n=1) \u00b7 3/3 folds"
+    ],
+    [
+      "Oxygen Skin Fitness Facial",
+      "Doctor Defendo Protect Cream",
+      4,
+      "0.14%",
+      "3.6% (\u22651.4%)",
+      "6.6x",
+      "0.88",
+      "Full history \u00b7 2/3 folds"
+    ],
+    [
+      "Picojoie Laser",
+      "Doctor Oxygen Repair Concentrate",
+      10,
+      "0.34%",
+      "2.6% (\u22651.4%)",
+      "2.3x",
+      "0.65",
+      "Confirmed (n\u22652) \u00b7 2/3 folds"
+    ],
+    [
+      "Classic Wellness Facial",
+      "Deep Cleansing Cleanser",
+      5,
+      "0.17%",
+      "1.8% (\u22650.8%)",
+      "4.7x",
+      "0.87",
+      "Full history \u00b7 2/2 folds"
+    ],
+    [
+      "Gua Sha Therapy",
+      "6 Action Concentrate",
+      4,
+      "0.14%",
+      "7.1% (\u22652.8%)",
+      "20.9x",
+      "0.97",
+      "Full history \u00b7 1/1 folds"
+    ],
+    [
+      "Anti-Blue Light Pico Therapy",
+      "Alpine Refreshing Toner",
+      4,
+      "0.14%",
+      "6.6% (\u22652.6%)",
+      "21.3x",
+      "0.97",
+      "Treatment paused"
+    ],
+    [
+      "Anti-Blue Light Pico Therapy",
+      "Doctor Oxygen Repair Concentrate",
+      5,
+      "0.17%",
+      "8.2% (\u22653.6%)",
+      "7.3x",
+      "0.88",
+      "Treatment paused"
+    ],
+    [
+      "Essential Post-Care (S\u2192S)",
+      "Oxy-Pico Laser session",
+      26,
+      "0.89%",
+      "86.7% (\u226570.3%)",
+      "8.5x",
+      "0.89",
+      "Confirmed (n\u22652)"
+    ]
+  ],
+  "table1_lift_min": 2.3066603535353534,
+  "table1_lift_max": 21.29690346083789,
+  "n_products": 93,
+  "retail_line_share": 0.38976164680390035,
+  "visits_with_both": 235,
+  "test_visit_share": 0.1125555935682518,
+  "confirmed_rules": [
+    [
+      "Picojoie Laser",
+      "Doctor Oxygen Repair Concentrate",
+      3,
+      5.0
+    ]
+  ],
+  "directional_rules": [
+    [
+      "Eye Treatment",
+      "Anti-Fatigue Eye Contour Gel",
+      1,
+      6.0
+    ],
+    [
+      "Picojoie Laser",
+      "Smooth Balancing Tonic",
+      1,
+      3.0
+    ]
+  ],
+  "n_not_repeated": 4,
+  "n_weakened": 0,
+  "cat_by": {
+    "Classic Facials": [
+      2,
+      12
+    ],
+    "Machine & Luxe Therapies": [
+      5,
+      9
+    ],
+    "TCM & Holistic": [
+      1,
+      1
+    ]
+  },
+  "cat_top": [
+    [
+      "TCM & Holistic",
+      "Swiss Calm",
+      3,
+      3.7
+    ],
+    [
+      "Machine & Luxe Therapies",
+      "Sun Protection Care",
+      8,
+      2.5
+    ],
+    [
+      "Classic Facials",
+      "Exfoliator",
+      2,
+      1.8
+    ]
+  ],
+  "persona_rows": [
+    [
+      "Machine & Laser Devotees",
+      388,
+      "3.3",
+      "MYR 2,516",
+      "12%",
+      "46%",
+      "13% Champions",
+      "Premium full-size repair & SPF after every laser session"
+    ],
+    [
+      "Classic Facial Loyalists",
+      283,
+      "2.1",
+      "MYR 1,431",
+      "8%",
+      "30%",
+      "10% Champions",
+      "Same-line home care: cleansers, toners, masks"
+    ],
+    [
+      "TCM Wellness Seekers",
+      94,
+      "1.9",
+      "MYR 844",
+      "2%",
+      "33%",
+      "18% At-Risk",
+      "Calming oils & Swiss Calm line, gentle entry price"
+    ],
+    [
+      "Body Slimming Package Regulars",
+      93,
+      "11.8",
+      "MYR 2,940",
+      "3%",
+      "81%",
+      "58% At-Risk",
+      "Win-back first; travel sizes & body-care add-ons"
+    ],
+    [
+      "Promo-Driven Bargain Seekers",
+      80,
+      "2.2",
+      "MYR 1,283",
+      "10%",
+      "34%",
+      "45% avg. discount",
+      "Bundle prices & member promos, not list price"
+    ],
+    [
+      "Retail-Only Product Shoppers",
+      66,
+      "1.8",
+      "MYR 1,454",
+      "100%",
+      "0%",
+      "6% Champions",
+      "Invite to a trial facial; replenishment reminders"
+    ]
+  ],
+  "body_at_risk_share": 0.5806451612903226,
+  "tiers": {
+    "Champions": {
+      "clients": 94,
+      "rev": 0.41518242381253484,
+      "cl": 0.09362549800796813,
+      "recency": 79.44680851063829
+    },
+    "Promising Regulars": {
+      "clients": 51,
+      "rev": 0.11335572760514305,
+      "cl": 0.05079681274900399,
+      "recency": 262.7647058823529
+    },
+    "At-Risk Regulars": {
+      "clients": 240,
+      "rev": 0.344766592756211,
+      "cl": 0.23904382470119523,
+      "recency": 908.5791666666667
+    },
+    "Hibernating Occasionals": {
+      "clients": 43,
+      "rev": 0.00616473833523906,
+      "cl": 0.04282868525896414,
+      "recency": 1037.2558139534883
+    },
+    "New Clients": {
+      "clients": 50,
+      "rev": 0.01011442419773529,
+      "cl": 0.049800796812749,
+      "recency": 84.56
+    },
+    "One-Time Walk-Ins": {
+      "clients": 526,
+      "rev": 0.11041609329313672,
+      "cl": 0.5239043824701195,
+      "recency": 871.5342205323194
+    }
+  },
+  "total_net_monetary": 1932604.33,
+  "rfm_skew": {
+    "Frequency": 3.8,
+    "Monetary": 6.8
+  },
+  "roi_pairs": [
+    [
+      "Picojoie Laser",
+      "Doctor Oxygen Repair Concentrate"
+    ],
+    [
+      "Eye Treatment",
+      "Anti-Fatigue Eye Contour Gel"
+    ],
+    [
+      "Classic Wellness Facial",
+      "Deep Cleansing Cleanser"
+    ],
+    [
+      "Oxygen Skin Fitness Facial",
+      "Doctor Defendo Protect Cream"
+    ]
+  ],
+  "roi_elig_recent": 32.25,
+  "roi_elig_hist": 50.0,
+  "roi_conv_min": 0.017793594306049824,
+  "roi_conv_max": 0.039999999999999994
+}

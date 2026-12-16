@@ -1,0 +1,46 @@
+{
+  "raw_rows": 6318,
+  "report_rows_removed": 5,
+  "clean_rows": 6313,
+  "codes_normalised": 183,
+  "multi_line_tickets": 1191,
+  "catalog_match_rate": 0.8960874386187233,
+  "free_retail_lines_excluded": 416,
+  "promo_gift_lines_excluded": 247,
+  "admin_lines_excluded": 362,
+  "package_as_retail_lines_excluded": 14,
+  "bundle_priced_retail_lines_excluded": 12,
+  "excluded_paid_myr": {
+    "admin_other": 173687.0,
+    "bundle_admin": 105874.45,
+    "bundle_priced_retail": 8997.93,
+    "service_package_as_retail": 11682.0
+  },
+  "type_C_paid_myr": 173687.0,
+  "clients_valid_code": 1004,
+  "top_treatments_revenue": {
+    "Oxy-Pico Laser": 176719.6,
+    "Classic Wellness Facial": 154965.21,
+    "Body Slimming Session": 127870.6,
+    "ExpreSculpt / EMS Muscle Toning": 122286.45,
+    "Picojoie Laser": 116836.87,
+    "HIFU Lifting": 89745.98
+  },
+  "sessions": 3446,
+  "service_sessions": 2923,
+  "clients": 1004,
+  "raw_customer_codes": 1006,
+  "baseline_attachment_rate": 0.08039685254875129,
+  "ticket_attachment_rate": 0.06516780710329098,
+  "service_revenue": 1362049.17,
+  "retail_revenue": 366249.53,
+  "date_min": "2021-01-06",
+  "date_max": "2025-11-15",
+  "attach_by_category": {
+    "Other Services": 0.0,
+    "Body Slimming & Massage": 0.0148,
+    "TCM & Holistic": 0.064,
+    "Machine & Luxe Therapies": 0.1207,
+    "Classic Facials": 0.1306
+  }
+}
